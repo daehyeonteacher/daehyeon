@@ -601,7 +601,7 @@ const Conn = {
   // 배포 전 아래 두 값을 채우면 학생은 입력 없이 QR/링크로 바로 접속됩니다.
   baked: {
     URL: "https://nmnwspykcsubuzkgecos.supabase.co/rest/v1/",
-    KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5tbndzcHlrY3N1YnV6a2dlY29zIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQxNzQxMDIsImV4cCI6MjA5OTc1MDEwMn0.eZc9F80P6ck8IfcvnhPtE8I1NFL1tr42VxNCqQr0PO0",
+    KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
  },
   cfg(){
     if (this.baked.URL && this.baked.KEY) return { url:this.baked.URL, key:this.baked.KEY };
